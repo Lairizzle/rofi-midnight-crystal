@@ -8,31 +8,31 @@ A modern [Rofi](https://github.com/davatorium/rofi) theme inspired by the [midni
 
 Colors are sourced directly from the midnight-crystal Neovim colorscheme.
 
-### Backgrounds
+## Theme Colors
 
-| Role          | Hex       | Preview |
-|---------------|-----------|---------|
-| Main editor   | `#271224` | ![](https://via.placeholder.com/14/271224/271224) |
-| Floats/sidebar | `#291E37` | ![](https://via.placeholder.com/14/291E37/291E37) |
-| Status line   | `#3B2A46` | ![](https://via.placeholder.com/14/3B2A46/3B2A46) |
-| Current line  | `#361B30` | ![](https://via.placeholder.com/14/361B30/361B30) |
-| Selections    | `#3D355F` | ![](https://via.placeholder.com/14/3D355F/3D355F) |
+| Role            | Hex       | Preview |
+|-----------------|-----------|---------|
+| Main editor     | `#271224` | ![](https://placehold.co/14x14/271224/ffffff) |
+| Floats/sidebar  | `#291E37` | ![](https://placehold.co/14x14/291E37/ffffff) |
+| Status line     | `#3B2A46` | ![](https://placehold.co/14x14/3B2A46/ffffff) |
+| Current line    | `#361B30` | ![](https://placehold.co/14x14/361B30/ffffff) |
+| Selections      | `#3D355F` | ![](https://placehold.co/14x14/3D355F/ffffff) |
 
 ### Accents
 
-| Role        | Hex       | Preview |
-|-------------|-----------|---------|
-| Default text | `#C0CAF5` | ![](https://via.placeholder.com/14/C0CAF5/C0CAF5) |
-| Keywords    | `#BB9AF7` | ![](https://via.placeholder.com/14/BB9AF7/BB9AF7) |
-| Functions   | `#61AFEF` | ![](https://via.placeholder.com/14/61AFEF/61AFEF) |
-| Comments    | `#9AA8FE` | ![](https://via.placeholder.com/14/9AA8FE/9AA8FE) |
-| Strings     | `#73DACA` | ![](https://via.placeholder.com/14/73DACA/73DACA) |
-| Operators   | `#7DCFFF` | ![](https://via.placeholder.com/14/7DCFFF/7DCFFF) |
-| Errors      | `#F7768E` | ![](https://via.placeholder.com/14/F7768E/F7768E) |
-| Warnings    | `#E0AF68` | ![](https://via.placeholder.com/14/E0AF68/E0AF68) |
-| Types       | `#2AC3DE` | ![](https://via.placeholder.com/14/2AC3DE/2AC3DE) |
-| Parameters  | `#FAB387` | ![](https://via.placeholder.com/14/FAB387/FAB387) |
-| Properties  | `#F5C2E7` | ![](https://via.placeholder.com/14/F5C2E7/F5C2E7) |
+| Role         | Hex       | Preview |
+|--------------|-----------|---------|
+| Default text | `#C0CAF5` | ![](https://placehold.co/14x14/C0CAF5/000000) |
+| Keywords     | `#BB9AF7` | ![](https://placehold.co/14x14/BB9AF7/000000) |
+| Functions    | `#61AFEF` | ![](https://placehold.co/14x14/61AFEF/000000) |
+| Comments     | `#9AA8FE` | ![](https://placehold.co/14x14/9AA8FE/000000) |
+| Strings      | `#73DACA` | ![](https://placehold.co/14x14/73DACA/000000) |
+| Operators    | `#7DCFFF` | ![](https://placehold.co/14x14/7DCFFF/000000) |
+| Errors       | `#F7768E` | ![](https://placehold.co/14x14/F7768E/000000) |
+| Warnings     | `#E0AF68` | ![](https://placehold.co/14x14/E0AF68/000000) |
+| Types        | `#2AC3DE` | ![](https://placehold.co/14x14/2AC3DE/000000) |
+| Parameters   | `#FAB387` | ![](https://placehold.co/14x14/FAB387/000000) |
+| Properties   | `#F5C2E7` | ![](https://placehold.co/14x14/F5C2E7/000000) |
 
 ---
 
